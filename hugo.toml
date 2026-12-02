@@ -21,6 +21,8 @@ enableRobotsTXT = true
 
 [params]
   adsenseClient = "ca-pub-6939017300505908"
+  # AdSense 재승인 통과 전까지 수동 빈 광고 슬롯 비활성화 (Auto Ads <head> 단독 유지)
+  manualAdSlots = false
   ga4MeasurementId = "G-2SCVZHNK8C"
   naverSiteVerification = "437c46727e031cbd83b7d462508028dc62b49d29"
   brandName = "퀀트 & 입찰 인텔리전스 랩"
